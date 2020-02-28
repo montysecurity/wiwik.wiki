@@ -13,6 +13,6 @@ This repo is dedicated to things I wish I knew as I was getting started in Cyber
 - CompTIA has entry level certifications for [pentesters](https://www.comptia.org/certifications/pentest) and [defenders](https://www.comptia.org/certifications/cybersecurity-analyst)
 - Some other notable certification bodies are the [Offensive Security](https://www.offensive-security.com) and [eLearn Security](https://www.elearnsecurity.com/)
 - Great online videos are made by [IppSec](https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA) and [The Cyber Mentor](https://www.youtube.com/channel/UC0ArlFuFYMpEewyRBzdLHiw)
-- "The Hacker Playbook 3: Practical Guide To Penetration Testing" is a very practical and easy to understand book on pentesting and it up to date as of Feb 2020
+- "The Hacker Playbook 3: Practical Guide To Penetration Testing" is a very practical and easy to understand book on pentesting and is up to date as of Feb 2020
 - [Pentestmonkey's reverse shell cheat sheet](http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet), I also have my own list [here](https://github.com/montysecurity/literature/tree/master/notes/persistence/shells)
 - [Mandiant Cyber Attack Lifecycle](https://www.iacpcybercenter.org/resource-center/what-is-cyber-crime/cyber-attack-lifecycle/)
