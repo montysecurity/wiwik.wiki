@@ -8,7 +8,8 @@ This repo is dedicated to things I wish I knew as I was getting started in Cyber
 - [HELK Hunting Platform](https://github.com/Cyb3rWard0g/HELK) (for aspiring threat hunters and defenders)
 - [MITRE ATT&CK Framework](https://attack.mitre.org)
 - [Mandiant APT Research](https://www.fireeye.com/current-threats/apt-groups.html)
-- You can basically make any Linux machine a Kali box by including the [official kali repos](https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/) in the sources list
+- You can basically make any Linux machine a Kali box by including the [official kali repos](https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/) in the sources list for the machine's package manager
+- [NetHunter](https://www.kali.org/kali-linux-nethunter/) exists
 - CompTIA has entry level certifications for [pentesters](https://www.comptia.org/certifications/pentest) and [defenders](https://www.comptia.org/certifications/cybersecurity-analyst)
 - Some other notable certification bodies are the [Offensive Security](https://www.offensive-security.com) and [eLearn Security](https://www.elearnsecurity.com/)
 - Great online videos are made by [IppSec](https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA) and [The Cyber Mentor](https://www.youtube.com/channel/UC0ArlFuFYMpEewyRBzdLHiw)
