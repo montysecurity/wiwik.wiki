@@ -10,6 +10,7 @@ This repo is dedicated to things I wish I knew as I was getting started in Cyber
 - [Mandiant APT Research](https://www.fireeye.com/current-threats/apt-groups.html)
 - You can basically make any Linux machine a Kali box by including the [official kali repos](https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/) in the sources list for the machine's package manager
 - [NetHunter](https://www.kali.org/kali-linux-nethunter/) exists
+- [Hak5](https://shop.hak5.org/) sells some really cool gear and [0 Day Clothing](https://www.zerodayclothing.com/) sells apparel for hackers
 - CompTIA has entry level certifications for [pentesters](https://www.comptia.org/certifications/pentest) and [defenders](https://www.comptia.org/certifications/cybersecurity-analyst)
 - Some other notable certification bodies are the [Offensive Security](https://www.offensive-security.com) and [eLearn Security](https://www.elearnsecurity.com/)
 - Great online videos are made by [IppSec](https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA) and [The Cyber Mentor](https://www.youtube.com/channel/UC0ArlFuFYMpEewyRBzdLHiw)
