@@ -1,5 +1,6 @@
-# What I Wish I Knew (Getting into Cybersecurity),
-## If We Share, We Win!
+# WIWIK (we-win)
+## What I Wish I Knew (Getting into Cybersecurity)
+### If We Share, We Win!
 
 This repo is dedicated to things I wish I knew as I was getting started in Cybersecurity, please feel free to add your own things.
 
