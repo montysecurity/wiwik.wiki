@@ -19,3 +19,4 @@ This repo is dedicated to things I wish I knew as I was getting started in Cyber
 - [Mandiant Cyber Attack Lifecycle](https://www.iacpcybercenter.org/resource-center/what-is-cyber-crime/cyber-attack-lifecycle/)
 - [XKCD](https://xkcd.com/) is where the comics/memes are at
 - Your first job in security may very well be one that you cannot talk about with friends and family
+- The [OWASP Top Ten](https://owasp.org/www-project-top-ten/) is a must-know for pentesters (in some cases)
