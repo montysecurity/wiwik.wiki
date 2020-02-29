@@ -18,3 +18,4 @@ This repo is dedicated to things I wish I knew as I was getting started in Cyber
 - [Pentestmonkey's reverse shell cheat sheet](http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet), I also have my own list [here](https://github.com/montysecurity/literature/tree/master/notes/persistence/shells)
 - [Mandiant Cyber Attack Lifecycle](https://www.iacpcybercenter.org/resource-center/what-is-cyber-crime/cyber-attack-lifecycle/)
 - [XKCD](https://xkcd.com/) is where the comics/memes are at
+- Your first job in security may very well be one that you cannot talk about with friends and family
