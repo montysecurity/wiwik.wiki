@@ -21,4 +21,6 @@ This repo is dedicated to things I wish I knew as I was getting started in Cyber
 - [XKCD](https://xkcd.com/) is where the comics/memes are at
 - Your first job in security may very well be one that you cannot talk about with friends and family
 - The [OWASP Top Ten](https://owasp.org/www-project-top-ten/) is a must-know for pentesters (in some cases)
+- That [SecLists](https://github.com/danielmiessler/SecLists), [crackmapexec](https://github.com/byt3bl33d3r/CrackMapExec), [linenum](https://github.com/rebootuser/LinEnum), [pentest monkey](http://pentestmonkey.net/), and [PEASS](https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite) all exists
 - [Hackerone](https://hackerone.com/) and [Bugcrowd](https://bugcrowd.com/) are a good place to start for hands-on pentesting experience
+- [The Google Cloud Platform](http://cloud.google.com/) offers a [free tier](https://cloud.google.com/free/docs/gcp-free-tier) that does not have a expiration date.
